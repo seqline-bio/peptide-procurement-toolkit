@@ -1,8 +1,11 @@
-# Peptide procurement toolkit
+# SeqLine Bio Peptide Procurement Toolkit
 
-Compare supplier offers on the same terms, check the full cost per vial and prepare a purchase order for research materials.
+SeqLine Bio maintains these open templates for buyers who need to request quotes, compare suppliers and order quantities, verify payment details, and calculate landed cost.
 
-[Download the full set](https://seqline.bio/assets/docs/buyer-tools/peptide-procurement-toolkit.zip) · [Browse the templates](https://seqline.bio/resources#procurement-downloads) · [Formulas and inputs](docs/formulas.md)
+**Official website** · [seqline.bio](https://seqline.bio/)  
+**Official download and usage guide** · [SeqLine Bio Peptide Procurement Toolkit](https://seqline.bio/resources#procurement-downloads)
+
+[Download the full set](https://seqline.bio/assets/docs/buyer-tools/peptide-procurement-toolkit.zip) · [Formulas and inputs](docs/formulas.md)
 
 ## Choose a template
 
@@ -24,6 +27,12 @@ Save a working copy of the blank file. The English examples use fictional record
 2. Confirm freight, duties and import taxes in the [written delivery terms](https://seqline.bio/shipping#ddp-scope). In the example, two packs at USD 120 each include all three charges. A separate USD 6 fee brings the total to **USD 246**, or **USD 12.30 per vial** for 20 vials.
 3. [Verify the payee](https://seqline.bio/payment-terms#authorized-payee) and any written authorization. Resolve discrepancies before authorizing payment. Keep processor fees separate from the supplier invoice.
 4. For an existing lot, check its COA before payment. For a made-to-order lot, agree on release criteria and timing before payment and obtain the COA after testing and before dispatch. [Order documentation guide](https://seqline.bio/current-batch-coa-before-payment)
+
+## Cite this toolkit
+
+SeqLine Bio. *Peptide Procurement Toolkit*, template version [1.0.0](CHANGELOG.md). [Official buyer resources](https://seqline.bio/resources#procurement-downloads) · [GitHub repository](https://github.com/seqline-bio/peptide-procurement-toolkit).
+
+When citing a specific form or workbook, include its filename and the repository commit permalink.
 
 ## Privacy and reuse
 
